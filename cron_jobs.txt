@@ -1,0 +1,5 @@
+# Backup every day at 2 AM
+0 2 * * * /home/gaurav/documents/devops/linux-automation-scripts/backup.sh
+
+# Monitor logs every 5 minutes
+*/5 * * * * /home/gaurav/documents/devops/linux-automation-scripts/monitor.sh
